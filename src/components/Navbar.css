@@ -1,0 +1,277 @@
+ .rugiet-nav-shell {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #fffcf9;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin-right: 15px;
+}
+
+.rugiet-nav-banner {
+  background-color: #1f776d;
+  padding: 6px 12px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.rugiet-nav-banner p {
+  margin: 0;
+}
+
+.rugiet-nav-banner a {
+  color: #fffcf9;
+  text-decoration: underline;
+  transition: opacity 0.2s ease;
+}
+
+.rugiet-nav-banner a:hover {
+  opacity: 0.7;
+}
+
+.rugiet-nav-inner {
+  position: relative;
+  padding: 0 24px;
+}
+
+.rugiet-nav-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 48px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: linear-gradient(91deg, rgba(87, 87, 87, 0.3) -2%, rgba(130, 102, 88, 0.3) 102%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.rugiet-nav-logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.rugiet-pill-nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  align-items: center;
+  gap: 6px;
+  border: 0.5px solid #78706c;
+  border-radius: 999px;
+  padding: 4px 6px;
+  background: transparent;
+  white-space: nowrap;
+}
+
+.rugiet-pill-nav a {
+  display: block;
+  padding: 6px 20px;
+  border-radius: 999px;
+  color: #fffcf9;
+  font-size: 12px;
+  font-weight: 500;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.rugiet-pill-nav a:hover {
+  background-color: #fffcf9;
+  color: #302621;
+}
+
+.rugiet-pill-nav p {
+  margin: 0;
+}
+
+.rugiet-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rugiet-cta-qualify {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 80px;
+  background-color: #4bbd92;
+  color: #fffcf9;
+  padding: 6px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.rugiet-cta-qualify:hover {
+  opacity: 0.85;
+}
+
+.rugiet-cta-login {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  height: 31px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background-color: #302621;
+  color: #fffcf9;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rugiet-cta-login span {
+  line-height: 1;
+}
+
+.rugiet-nav-burger {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.rugiet-nav-burger span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #fffcf9;
+}
+
+.rugiet-nav-drawer {
+  position: fixed;
+  inset: 0;
+  padding-top: 110px;
+  background: transparent;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.rugiet-nav-drawer.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.rugiet-nav-drawer-content {
+  min-height: 100vh;
+  background-color: #f0ede9;
+  padding: 0 24px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.rugiet-nav-drawer-label {
+  margin: 0 4px 8px 4px;
+  color: #7c6d65;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.rugiet-nav-drawer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.rugiet-nav-drawer-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 4px;
+  border-top: 0.5px solid #dad9d8;
+  text-decoration: none;
+  color: #302621;
+  background-color: #f0ede9;
+}
+
+.rugiet-nav-drawer-link:first-child {
+  border-top: none;
+}
+
+.rugiet-nav-drawer-link-text {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.rugiet-nav-drawer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rugiet-nav-drawer-contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-left: 4px;
+}
+
+.rugiet-nav-drawer-contact a {
+  color: #7c6d65;
+  font-size: 15px;
+  text-decoration: underline;
+}
+
+.rugiet-nav-drawer-contact p {
+  color: #7c6d65;
+  margin: 0;
+  font-size: 13px;
+}
+
+@media (min-width: 640px) {
+  .rugiet-nav-banner {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .rugiet-nav-banner {
+    padding: 12px 24px;
+  }
+
+  .rugiet-nav-bar {
+    height: 60px;
+    padding: 10px 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .rugiet-nav-inner {
+    padding: 0 80px;
+  }
+
+  .rugiet-pill-nav {
+    display: flex;
+  }
+
+  .rugiet-cta-login {
+    display: inline-flex;
+    background-color: #dad9d8;
+    color: #302621;
+  }
+
+  .rugiet-nav-burger {
+    display: none;
+  }
+}
